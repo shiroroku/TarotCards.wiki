@@ -1,6 +1,6 @@
 ### General:
 * [Tarot Deck](https://github.com/shiroroku/TarotCards/wiki/Tarot-Deck)
-* Configuration and Data
+* [Configuration and Data](https://github.com/shiroroku/TarotCards/wiki/Configuration-and-Data)
 
 ### Tarot Cards:
 * [Death](https://github.com/shiroroku/TarotCards/wiki/Death)
