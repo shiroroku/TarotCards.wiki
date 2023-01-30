@@ -1,0 +1,1 @@
+The Strength Card applies a constant potion buff of Strength 2.
