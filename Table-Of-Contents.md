@@ -5,7 +5,7 @@
 ### Tarot Cards:
 * [Death](https://github.com/shiroroku/TarotCards/wiki/Death)
 * [Judgement](https://github.com/shiroroku/TarotCards/wiki/Judgement)
-* Justice
+* [Justice](https://github.com/shiroroku/TarotCards/wiki/Justice)
 * Strength
 * Temperance
 * The Chariot
