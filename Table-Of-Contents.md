@@ -6,9 +6,9 @@
 * [Death](https://github.com/shiroroku/TarotCards/wiki/Death)
 * [Judgement](https://github.com/shiroroku/TarotCards/wiki/Judgement)
 * [Justice](https://github.com/shiroroku/TarotCards/wiki/Justice)
-* Strength
+* [Strength](https://github.com/shiroroku/TarotCards/wiki/Strength)
 * Temperance
-* The Chariot
+* [The Chariot](https://github.com/shiroroku/TarotCards/wiki/The-Chariot)
 * The Devil
 * The Emperor
 * The Empress
