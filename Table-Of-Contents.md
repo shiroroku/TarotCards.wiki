@@ -7,7 +7,7 @@
 * [Judgement](https://github.com/shiroroku/TarotCards/wiki/Judgement)
 * [Justice](https://github.com/shiroroku/TarotCards/wiki/Justice)
 * [Strength](https://github.com/shiroroku/TarotCards/wiki/Strength)
-* Temperance
+* [Temperance](https://github.com/shiroroku/TarotCards/wiki/Temperance)
 * [The Chariot](https://github.com/shiroroku/TarotCards/wiki/The-Chariot)
 * The Devil
 * The Emperor
