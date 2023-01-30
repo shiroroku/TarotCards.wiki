@@ -1,0 +1,1 @@
+The Temperance Card reduces all hunger buildup by 50%.
