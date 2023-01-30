@@ -1,7 +1,5 @@
-## Welcome to the Tarot Cards wiki!
-
 ### General:
-* Tarot Deck
+* [Tarot Deck](https://github.com/shiroroku/TarotCards/wiki/Tarot-Deck)
 * Configuration and Data
 
 ### Tarot Cards:
