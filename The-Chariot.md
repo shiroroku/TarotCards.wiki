@@ -1,0 +1,1 @@
+The Chariot Card gives the player a 50% speed boost. The boost is applied only to the players base speed.
