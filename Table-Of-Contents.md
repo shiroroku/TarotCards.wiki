@@ -1,0 +1,29 @@
+## Welcome to the Tarot Cards wiki!
+
+### General:
+* Tarot Deck
+* Configuration and Data
+
+### Tarot Cards:
+* Death
+* Judgement
+* Justice
+* Strength
+* Temperance
+* The Chariot
+* The Devil
+* The Emperor
+* The Empress
+* The Fool
+* The Hanged Man
+* The Hierophant
+* The High Priestess
+* The Lovers
+* The Magician
+* The Moon
+* The Star
+* The Sun
+* The Tower
+* The World
+* Wheel Of Fortune
+
