@@ -3,7 +3,7 @@
 * Configuration and Data
 
 ### Tarot Cards:
-* Death
+* [Death](https://github.com/shiroroku/TarotCards/wiki/Death)
 * Judgement
 * Justice
 * Strength
