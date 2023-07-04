@@ -1,6 +1,5 @@
-Welcome to the Tarot Cards wiki!
-
-**Check out the [Table of Contents](https://github.com/shiroroku/TarotCards/wiki/Table-Of-Contents).**
+Welcome to the Tarot Cards wiki!  
+_Check the sidebar for more pages_
 
 If you're looking to disable a card/tweak its settings visit [Configuration And Data](https://github.com/shiroroku/TarotCards/wiki/Configuration-and-Data)
 
